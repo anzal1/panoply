@@ -30,7 +30,7 @@ ort = { version = "=2.0.0-rc.13", default-features = false, features = ["std", "
 panoply-platform-macos = { path = "../panoply-platform-macos" }
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Foundation",
     "Foundation_Collections",
     "Globalization",
